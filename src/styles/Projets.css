@@ -159,11 +159,20 @@
 }
 
 .projet-technologies li {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
   padding: 0 .5rem;
   border: 1px solid var(--bordure);
   border-radius: 4px;
   background: var(--teinte);
   font-size: .88rem;
+}
+
+.projet-technologies img {
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: contain;
 }
 
 .projet-lien {

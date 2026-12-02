@@ -12,6 +12,17 @@ import grimoireAccueil from '../assets/projets/grimoire-accueil.webp'
 import grimoireConnexion from '../assets/projets/grimoire-connexion.webp'
 import qwantaMaquette from '../assets/projets/qwanta-maquette.webp'
 import qwantaVeille from '../assets/projets/qwanta-veille.webp'
+import logoHtml from '../assets/logos/html5.svg'
+import logoCss from '../assets/logos/css.svg'
+import logoJavascript from '../assets/logos/javascript.svg'
+import logoReact from '../assets/logos/react.svg'
+
+const logosTechnologies = {
+  HTML: logoHtml,
+  CSS: logoCss,
+  JavaScript: logoJavascript,
+  React: logoReact,
+}
 
 const projets = [
   {
@@ -165,7 +176,14 @@ function Projets() {
                 <p>{projet.description}</p>
                 <p>{projet.realisations}</p>
                 <ul className="projet-technologies" aria-label="Technologies et outils">
-                  {projet.technologies.map((technologie) => <li key={technologie}>{technologie}</li>)}
+                  {projet.technologies.map((technologie) => (
+                    <li key={technologie}>
+                      {logosTechnologies[technologie] && (
+                        <img src={logosTechnologies[technologie]} alt="" width="20" height="20" />
+                      )}
+                      {technologie}
+                    </li>
+                  ))}
                 </ul>
                 <a className="projet-lien" href={projet.lien}>{projet.libelleLien}</a>
               </div>

@@ -22,6 +22,13 @@ Portfolio de développeuse web junior réalisé dans le cadre de ma formation Op
 
 Le portfolio est développé avec React, JavaScript, HTML et CSS, et construit avec Vite.
 
+## Crédits des logos
+
+- HTML5 : logo du [W3C](https://www.w3.org/html/logo/), sous [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- CSS : [CSS logo](https://github.com/CSS-Next/logo.css), sous [CC0 1.0](https://github.com/CSS-Next/logo.css/blob/main/LICENSE).
+- JavaScript : [logo.js](https://github.com/voodootikigod/logo.js), sous licence MIT incluse dans le fichier SVG.
+- React : logo de [Create React App](https://github.com/facebook/create-react-app), sous licence MIT incluse dans `src/assets/logos/LICENCE-react.txt`.
+
 ## Installation et utilisation
 
 Prérequis : Node.js et npm.
