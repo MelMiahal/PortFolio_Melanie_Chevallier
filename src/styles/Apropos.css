@@ -1,0 +1,78 @@
+.a-propos {
+  padding: 3.5rem 0;
+  background: var(--teinte);
+}
+
+.section-titre {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-top: .75rem;
+  border-top: 3px solid var(--texte);
+}
+
+.section-numero {
+  color: var(--principal);
+  font: 700 clamp(2.2rem, 8vw, 3.6rem)/1 Georgia, serif;
+}
+
+.section-titre h2 {
+  margin: 0;
+  font: 700 clamp(1.8rem, 6vw, 2.8rem)/1.15 Georgia, serif;
+}
+
+.a-propos-cartes {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.carte {
+  padding: 1.25rem;
+  border: 1px solid var(--bordure);
+  border-top: 4px solid var(--principal);
+  background: var(--surface);
+}
+
+.carte h3,
+.personnalite-titre {
+  font-size: 1.17em;
+}
+
+.a-propos .carte h3::after,
+.a-propos .personnalite-titre::after {
+  content: '';
+  display: block;
+  width: 2rem;
+  height: 2px;
+  margin-top: .35rem;
+  background: var(--accent);
+}
+
+.carte h3 {
+  margin: 0 0 .5em;
+}
+
+.personnalite-titre {
+  margin: 1.5rem 0 .5em;
+}
+
+.carte p {
+  margin: 0 0 1em;
+}
+
+.carte p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 640px) {
+  .a-propos-cartes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .a-propos {
+    padding: 5rem 0;
+  }
+}
