@@ -321,10 +321,11 @@ button {
     font-size: .85rem;
     font-weight: 600;
     white-space: nowrap;
+    visibility: hidden;
     opacity: 0;
     pointer-events: none;
     transform: translateX(.35rem);
-    transition: opacity .2s, transform .2s;
+    transition: opacity .2s, transform .2s, visibility 0s linear .2s;
   }
 
   .navigation-laterale a:hover,
@@ -334,8 +335,10 @@ button {
 
   .navigation-laterale a:hover .navigation-laterale-titre,
   .navigation-laterale a:focus-visible .navigation-laterale-titre {
+    visibility: visible;
     opacity: 1;
     transform: translateX(0);
+    transition-delay: 0s;
   }
 }
 
