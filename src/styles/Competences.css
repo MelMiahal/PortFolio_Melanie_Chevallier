@@ -1,1 +1,86 @@
-/* Styles de la section Compétences à venir. */
+.competences {
+  padding: 3.5rem 0;
+}
+
+.competences-grille {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.competences-carte {
+  padding: 1.25rem;
+  border: 1px solid var(--bordure);
+  border-top: 4px solid var(--principal);
+  background: var(--surface);
+}
+
+.competences-carte-bases {
+  border-top-color: var(--accent);
+}
+
+.competences-carte-decouverte {
+  border-top-style: dashed;
+}
+
+.competences-en-tete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+}
+
+.competences-en-tete h3 {
+  margin: 0;
+  font-size: 1.17em;
+}
+
+.competences-niveau {
+  display: flex;
+  gap: .3rem;
+}
+
+.competences-niveau span {
+  width: 1.4rem;
+  height: .6rem;
+  border: 2px solid var(--principal);
+}
+
+.competences-niveau .actif {
+  background: var(--principal);
+}
+
+.competences-statut {
+  color: var(--accent);
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.competences-liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.competences-liste li {
+  padding: 0 .5rem;
+  border: 1px solid var(--bordure);
+  border-radius: 4px;
+  background: var(--teinte);
+  font-size: .88rem;
+}
+
+@media (min-width: 900px) {
+  .competences {
+    padding: 5rem 0;
+  }
+
+  .competences-grille {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -2,8 +2,60 @@ import '../styles/Competences.css'
 
 function Competences() {
   return (
-    <section id="competences">
-      <h2>Compétences</h2>
+    <section id="competences" className="competences" aria-labelledby="titre-competences">
+      <div className="conteneur">
+        <div className="section-titre">
+          <span className="section-numero" aria-hidden="true">02</span>
+          <h2 id="titre-competences">Compétences</h2>
+        </div>
+        <p>Mon inventaire, classé par niveau.</p>
+        <div className="competences-grille">
+          <article className="competences-carte">
+            <div className="competences-en-tete">
+              <h3>Pratiqué</h3>
+              <span className="competences-niveau" aria-hidden="true">
+                <span className="actif"></span><span className="actif"></span><span className="actif"></span>
+              </span>
+            </div>
+            <p className="competences-statut">Utilisé en projet validé</p>
+            <ul className="competences-liste">
+              <li>HTML / CSS responsive</li>
+              <li>JavaScript, DOM, API</li>
+              <li>React, React Router, Vite</li>
+              <li>Lighthouse, WAVE, SEO</li>
+              <li>Git / GitHub</li>
+            </ul>
+          </article>
+          <article className="competences-carte competences-carte-bases">
+            <div className="competences-en-tete">
+              <h3>Bases</h3>
+              <span className="competences-niveau" aria-hidden="true">
+                <span className="actif"></span><span className="actif"></span><span></span>
+              </span>
+            </div>
+            <p className="competences-statut">Vu en formation, en progression</p>
+            <ul className="competences-liste">
+              <li>Node.js, Express</li>
+              <li>MongoDB, Mongoose</li>
+              <li>API REST, MVC</li>
+            </ul>
+          </article>
+          <article className="competences-carte competences-carte-decouverte">
+            <div className="competences-en-tete">
+              <h3>À débloquer</h3>
+              <span className="competences-niveau" aria-hidden="true">
+                <span className="actif"></span><span></span><span></span>
+              </span>
+            </div>
+            <p className="competences-statut">À découvrir ou approfondir</p>
+            <ul className="competences-liste">
+              <li>Tests</li>
+              <li>TypeScript</li>
+              <li>PHP, Symfony</li>
+            </ul>
+          </article>
+        </div>
+      </div>
     </section>
   )
 }
