@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react'
 import '../styles/Projets.css'
 import bookiAccueil from '../assets/projets/booki-accueil.webp'
 import bookiActivites from '../assets/projets/booki-activites.webp'
@@ -93,6 +94,35 @@ const projets = [
 ]
 
 function Projets() {
+  const carrousel = useRef(null)
+  const [projetActif, setProjetActif] = useState(0)
+
+  useEffect(() => {
+    const element = carrousel.current
+
+    function actualiserNavigation() {
+      if (element.clientWidth > 0) {
+        const index = Math.round(element.scrollLeft / element.clientWidth)
+        setProjetActif(Math.max(0, Math.min(index, projets.length - 1)))
+      }
+    }
+
+    element.addEventListener('scroll', actualiserNavigation)
+    const observateur = new ResizeObserver(actualiserNavigation)
+    observateur.observe(element)
+
+    return () => {
+      element.removeEventListener('scroll', actualiserNavigation)
+      observateur.disconnect()
+    }
+  }, [])
+
+  function afficherProjet(index) {
+    const element = carrousel.current
+    element.scrollTo({ left: index * element.clientWidth, behavior: 'instant' })
+    setProjetActif(index)
+  }
+
   return (
     <section id="projets" className="projets" aria-labelledby="titre-projets">
       <div className="conteneur">
@@ -100,7 +130,14 @@ function Projets() {
           <span className="section-numero" aria-hidden="true">03</span>
           <h2 id="titre-projets">Projets</h2>
         </div>
-        <div className="projets-carrousel">
+        <div
+          id="liste-projets"
+          className="projets-carrousel"
+          ref={carrousel}
+          role="region"
+          aria-label="Projets à faire défiler"
+          tabIndex={0}
+        >
           {projets.map((projet, index) => (
             <article className="projet-carte" key={projet.titre}>
               {projet.images ? (
@@ -134,6 +171,43 @@ function Projets() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="projets-navigation" aria-label="Navigation des projets">
+          <button
+            type="button"
+            className="projets-fleche"
+            aria-label="Projet précédent"
+            aria-controls="liste-projets"
+            onClick={() => afficherProjet((projetActif - 1 + projets.length) % projets.length)}
+          >
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <path d="M15 5l-7 7 7 7" />
+            </svg>
+          </button>
+          <div className="projets-points">
+            {projets.map((projet, index) => (
+              <button
+                type="button"
+                className="projets-point"
+                key={projet.titre}
+                aria-label={`Afficher le projet ${index + 1} : ${projet.titre}`}
+                aria-controls="liste-projets"
+                aria-current={projetActif === index ? 'true' : undefined}
+                onClick={() => afficherProjet(index)}
+              />
+            ))}
+          </div>
+          <button
+            type="button"
+            className="projets-fleche"
+            aria-label="Projet suivant"
+            aria-controls="liste-projets"
+            onClick={() => afficherProjet((projetActif + 1) % projets.length)}
+          >
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <path d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
         </div>
       </div>
     </section>

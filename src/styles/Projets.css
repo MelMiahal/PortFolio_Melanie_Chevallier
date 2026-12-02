@@ -3,19 +3,94 @@
   background: var(--teinte);
 }
 
+.projets-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .25rem;
+  margin-top: 1rem;
+}
+
+.projets-navigation button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  color: var(--principal);
+  background: transparent;
+  cursor: pointer;
+}
+
+.projets-navigation .projets-fleche {
+  flex: none;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+
+.projets-fleche svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.projets-navigation button[aria-disabled="true"] {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.projets-points {
+  display: flex;
+  flex: 0 1 264px;
+  justify-content: center;
+  min-width: 0;
+}
+
+.projets-navigation .projets-point {
+  flex: 1 1 44px;
+  min-width: 24px;
+}
+
+.projets-point::after {
+  content: '';
+  width: .75rem;
+  height: .75rem;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+}
+
+.projets-point[aria-current="true"]::after {
+  background: var(--accent);
+}
+
 .projets-carrousel {
-  display: grid;
-  gap: 1.25rem;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.projets-carrousel::-webkit-scrollbar {
+  display: none;
 }
 
 .projet-carte {
   display: grid;
+  flex: 0 0 100%;
   gap: 1.25rem;
   min-width: 0;
   padding: 1.25rem;
   border: 1px solid var(--bordure);
   background: var(--surface);
   overflow-wrap: anywhere;
+  scroll-snap-align: start;
 }
 
 .projet-carte > div {
@@ -107,5 +182,11 @@
   .projet-carte {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
     align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projets-carrousel {
+    scroll-behavior: auto;
   }
 }
