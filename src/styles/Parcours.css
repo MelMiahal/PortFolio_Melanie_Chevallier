@@ -1,1 +1,77 @@
-/* Styles de la section Parcours à venir. */
+.parcours {
+  padding: 3.5rem 0;
+}
+
+.parcours .section-titre h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.parcours-introduction::after {
+  content: '';
+  display: block;
+  width: 2rem;
+  height: 2px;
+  margin-top: .35rem;
+  background: var(--accent);
+}
+
+.parcours-etapes {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: etape;
+}
+
+.parcours-etapes li {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: .5rem;
+  padding: .75rem 0;
+  border-bottom: 1px solid var(--bordure);
+  counter-increment: etape;
+}
+
+.parcours-etapes li::before {
+  content: counter(etape, decimal-leading-zero);
+  color: var(--principal);
+  font: 700 1.5rem Georgia, serif;
+}
+
+.parcours-etapes h3,
+.parcours-etapes p {
+  margin: 0;
+}
+
+.parcours-en-tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .15rem 1rem;
+}
+
+.parcours-validation {
+  color: var(--principal);
+  font-size: .95rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.parcours-validation > span {
+  font-size: 1.15em;
+}
+
+@media (min-width: 700px) {
+  .parcours-etapes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .parcours-etapes li {
+    grid-template-columns: 4rem 1fr;
+  }
+}
