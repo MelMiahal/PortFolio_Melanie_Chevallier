@@ -18,9 +18,11 @@ function Apropos() {
             </p>
             <p>
               Les projets réalisés pendant ma formation OpenClassrooms me
-              permettent de mettre mes nouvelles compétences en pratique. Je
-              continue à explorer les métiers du web pour préciser l’orientation
-              professionnelle qui me correspond.
+              permettent de mettre mes nouvelles compétences en pratique. Parmi
+              mes projets, j’ai notamment développé l’application Kasa avec React
+              et optimisé le site de Nina Carducci pour améliorer ses performances
+              et son référencement. Je continue à explorer les métiers du web
+              pour préciser l’orientation professionnelle qui me correspond.
             </p>
           </article>
           <article className="carte">
