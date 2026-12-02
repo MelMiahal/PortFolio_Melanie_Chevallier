@@ -1,3 +1,5 @@
+import '../styles/Parcours.css'
+
 function Parcours() {
   return (
     <section id="parcours">

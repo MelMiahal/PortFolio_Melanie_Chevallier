@@ -1,3 +1,5 @@
+import '../styles/Accueil.css'
+
 function Accueil() {
   return (
     <section id="accueil" className="accueil">

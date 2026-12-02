@@ -1,3 +1,5 @@
+import '../styles/Projets.css'
+
 function Projets() {
   return (
     <section id="projets">

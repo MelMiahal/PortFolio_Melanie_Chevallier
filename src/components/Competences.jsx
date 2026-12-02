@@ -1,3 +1,5 @@
+import '../styles/Competences.css'
+
 function Competences() {
   return (
     <section id="competences">

@@ -5,7 +5,7 @@ import Competences from './components/Competences.jsx'
 import Projets from './components/Projets.jsx'
 import Parcours from './components/Parcours.jsx'
 import Contact from './components/Contact.jsx'
-import './App.css'
+import './styles/App.css'
 
 function App() {
   const [modeSombre, setModeSombre] = useState(false)
