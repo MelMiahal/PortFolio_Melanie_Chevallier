@@ -1,1 +1,42 @@
-/* Styles de la section Contact à venir. */
+.contact {
+  padding: 3.5rem 0;
+}
+
+.contact h3::after {
+  content: '';
+  display: block;
+  width: 2rem;
+  height: 2px;
+  margin-top: .35rem;
+  background: #ff9f7a;
+}
+
+.contact-bloc {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  color: var(--sur-bandeau);
+  background: var(--bandeau);
+}
+
+.contact h3 {
+  margin: 0;
+  font: 700 clamp(1.8rem, 6vw, 2.8rem)/1.15 Georgia, serif;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+
+.contact-actions .bouton {
+  max-width: 100%;
+  border-color: var(--sur-bandeau);
+  color: var(--sur-bandeau);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.contact-bloc :focus-visible {
+  outline-color: var(--sur-bandeau);
+}
