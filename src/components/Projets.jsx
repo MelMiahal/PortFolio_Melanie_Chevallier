@@ -35,6 +35,7 @@ const projets = [
       { src: bookiActivites, largeur: 1930, hauteur: 768, alt: 'Section présentant plusieurs activités et lieux touristiques à Marseille' },
     ],
     lien: 'https://github.com/MelMiahal/Booki_Melanie_Chevallier',
+    nouvelOnglet: true,
     libelleLien: 'Voir le code sur GitHub : Booki',
   },
   {
@@ -48,6 +49,7 @@ const projets = [
       { src: sophieProjets, largeur: 1333, hauteur: 768, alt: 'Galerie des projets de Sophie Bluel avec filtres par catégorie' },
     ],
     lien: 'https://github.com/MelMiahal/Portfolio_Sophie_Bluel',
+    nouvelOnglet: true,
     libelleLien: 'Voir le code sur GitHub : Sophie Bluel',
   },
   {
@@ -61,6 +63,7 @@ const projets = [
       { src: ninaPortfolio, largeur: 986, hauteur: 768, alt: 'Galerie du site de Nina Carducci avec filtres par catégorie' },
     ],
     lien: 'https://github.com/MelMiahal/Nina_Carducci_photographe',
+    nouvelOnglet: true,
     libelleLien: 'Voir le code sur GitHub : Nina Carducci, site de photographe',
   },
   {
@@ -74,6 +77,7 @@ const projets = [
       { src: kasaLogement, largeur: 1112, hauteur: 768, alt: 'Page d’un logement Kasa avec carrousel de photos et accordéons' },
     ],
     lien: 'https://github.com/MelMiahal/Projet_React_Kasa',
+    nouvelOnglet: true,
     libelleLien: 'Voir le code sur GitHub : Kasa, application de location',
   },
   {
@@ -87,6 +91,7 @@ const projets = [
       { src: grimoireConnexion, largeur: 951, hauteur: 768, alt: 'Formulaire de connexion et d’inscription de Mon Vieux Grimoire' },
     ],
     lien: 'https://github.com/MelMiahal/Mon_Vieux_Grimoire',
+    nouvelOnglet: true,
     libelleLien: 'Voir le code sur GitHub : Mon Vieux Grimoire',
   },
   {
@@ -185,7 +190,14 @@ function Projets() {
                     </li>
                   ))}
                 </ul>
-                <a className="projet-lien" href={projet.lien}>{projet.libelleLien}</a>
+                <a
+                  className="projet-lien"
+                  href={projet.lien}
+                  target={projet.nouvelOnglet ? '_blank' : undefined}
+                  rel={projet.nouvelOnglet ? 'noopener noreferrer' : undefined}
+                >
+                  {projet.libelleLien}{projet.nouvelOnglet && ' (nouvel onglet)'}
+                </a>
               </div>
             </article>
           ))}

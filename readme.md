@@ -15,6 +15,7 @@ Portfolio de développeuse web junior réalisé dans le cadre de ma formation Op
 
 - Mise en page adaptée aux ordinateurs, tablettes et mobiles.
 - Navigation par sections et carrousel de projets.
+- Ouverture des liens GitHub des projets dans un nouvel onglet.
 - Modes clair et sombre.
 - Lien de contact par e-mail et accès à mon profil GitHub.
 - Mentions légales accessibles en pied de page.
