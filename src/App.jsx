@@ -149,7 +149,24 @@ function App() {
       </main>
       <footer className="pied-de-page">
         <div className="conteneur pied-contenu">
-          <p>Mélanie Chevallier · Développeuse web</p>
+          <details className="mentions-legales">
+            <summary>Mentions légales</summary>
+            <div className="mentions-legales-contenu">
+              <p>
+                <strong>Éditrice du site</strong><br />
+                Mélanie Chevallier<br />
+                Contact : <a href="mailto:melanie.chevallier.pro@gmail.com">melanie.chevallier.pro@gmail.com</a>
+              </p>
+              <p>
+                <strong>Hébergement</strong><br />
+                Vercel Inc.<br />
+                440 N Barranca Avenue #4133<br />
+                Covina, CA 91723, États-Unis<br />
+                <a href="https://vercel.com">vercel.com</a>
+              </p>
+            </div>
+          </details>
+          <p className="pied-identite">Mélanie Chevallier · Développeuse web</p>
           <a href="#accueil">Retour en haut ↑</a>
         </div>
       </footer>

@@ -17,6 +17,7 @@ Portfolio de développeuse web junior réalisé dans le cadre de ma formation Op
 - Navigation par sections et carrousel de projets.
 - Modes clair et sombre.
 - Lien de contact par e-mail et accès à mon profil GitHub.
+- Mentions légales accessibles en pied de page.
 
 ## Technologies
 

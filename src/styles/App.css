@@ -93,7 +93,7 @@ button {
 .pied-contenu {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: .5rem 1rem;
 }
@@ -108,6 +108,47 @@ button {
   min-height: 44px;
   color: inherit;
   text-underline-offset: .2em;
+}
+
+.pied-identite {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (min-width: 720px) {
+  .pied-contenu {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .pied-contenu > a {
+    justify-self: end;
+  }
+}
+
+.mentions-legales summary {
+  width: fit-content;
+  min-height: 44px;
+  padding-block: .6rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.mentions-legales-contenu {
+  display: grid;
+  gap: 1rem;
+  padding-block: .5rem;
+}
+
+.mentions-legales-contenu a {
+  display: inline;
+  overflow-wrap: anywhere;
+}
+
+.pied-de-page :focus-visible {
+  outline-color: var(--sur-bandeau);
 }
 
 .entete-contenu {
