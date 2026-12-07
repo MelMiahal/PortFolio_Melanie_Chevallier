@@ -19,11 +19,19 @@ function Competences() {
             </div>
             <p className="competences-statut">Utilisé en projet validé</p>
             <ul className="competences-liste">
-              <li>HTML / CSS responsive</li>
-              <li>JavaScript, DOM, API</li>
-              <li>React, React Router, Vite</li>
-              <li>Lighthouse, WAVE, SEO</li>
-              <li>Git / GitHub</li>
+              <li>HTML</li>
+              <li>CSS responsive</li>
+              <li>JavaScript</li>
+              <li>DOM</li>
+              <li>API</li>
+              <li>React</li>
+              <li>React Router</li>
+              <li>Vite</li>
+              <li>Lighthouse</li>
+              <li>WAVE</li>
+              <li>SEO</li>
+              <li>Git</li>
+              <li>GitHub</li>
             </ul>
           </article>
           <article className="competences-carte competences-carte-bases">
@@ -35,9 +43,12 @@ function Competences() {
             </div>
             <p className="competences-statut">Vu en formation, en progression</p>
             <ul className="competences-liste">
-              <li>Node.js, Express</li>
-              <li>MongoDB, Mongoose</li>
-              <li>API REST, MVC</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>Mongoose</li>
+              <li>API REST</li>
+              <li>MVC</li>
             </ul>
           </article>
           <article className="competences-carte competences-carte-decouverte">
@@ -51,7 +62,8 @@ function Competences() {
             <ul className="competences-liste">
               <li>Tests</li>
               <li>TypeScript</li>
-              <li>PHP, Symfony</li>
+              <li>PHP</li>
+              <li>Symfony</li>
             </ul>
           </article>
         </div>
