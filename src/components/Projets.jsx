@@ -28,8 +28,11 @@ const projets = [
   {
     titre: "Booki, site de recherche d'hébergements et d'activités",
     categorie: 'Pages web responsives',
-    description: "Intégration de l'interface d'un site présentant des hébergements en location ainsi que des activités dans la ville de votre choix.",
-    realisations: 'Adaptation des maquettes pour ordinateur, tablette et mobile en HTML et CSS.',
+    contexte: "Booki est un projet de formation visant à présenter des hébergements et des activités. L'objectif était d'intégrer l'interface à partir de maquettes pour ordinateur, tablette et mobile.",
+    realisations: "J'ai développé la page en HTML et CSS en adaptant sa mise en page aux différentes tailles d'écran.",
+    competences: "Ce projet m'a permis de pratiquer l'intégration de maquettes et le responsive design.",
+    resultat: "Une interface présentant les hébergements et les activités, adaptée à plusieurs formats d'écran.",
+    amelioration: "Approfondir les tests d'accessibilité et la navigation au clavier.",
     technologies: ['HTML', 'CSS', 'Responsive'],
     images: [      { src: bookiAccueil, largeur: 1075, hauteur: 768, alt: 'Accueil du site Booki avec formulaire de recherche, filtres et cartes de logements à Marseille' },
       { src: bookiActivites, largeur: 1930, hauteur: 768, alt: 'Section présentant plusieurs activités et lieux touristiques à Marseille' },
@@ -41,8 +44,11 @@ const projets = [
   {
     titre: 'Sophie Bluel, portfolio d’architecte d’intérieur',
     categorie: 'JavaScript dynamique',
-    description: 'Développement des fonctionnalités dynamiques du portfolio d’une architecte d’intérieur, à partir d’une interface existante.',
-    realisations: 'Galerie de projets reliée à une API, page de connexion administrateur et modale d’ajout de médias.',
+    contexte: 'Le projet consistait à rendre dynamique le portfolio d’une architecte d’intérieur à partir d’une interface existante.',
+    realisations: 'J’ai développé en JavaScript une galerie reliée à une API, des filtres par catégorie, une connexion administrateur et une modale d’ajout de médias.',
+    competences: 'J’ai pratiqué la manipulation du DOM, les échanges avec une API et la gestion d’interactions utilisateur.',
+    resultat: 'Une galerie dynamique et une interface permettant d’administrer les projets.',
+    amelioration: 'Ajouter des tests automatisés pour vérifier les principales fonctionnalités.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'API'],
     images: [
       { src: sophieAccueil, largeur: 1859, hauteur: 768, alt: 'Page d’accueil du portfolio de Sophie Bluel, architecte d’intérieur' },
@@ -55,8 +61,11 @@ const projets = [
   {
     titre: 'Nina Carducci, site de photographe',
     categorie: 'Optimisation',
-    description: 'Optimisation des performances, du référencement et de l’accessibilité d’un site de photographe.',
-    realisations: 'Audit et optimisation des images, du code et du SEO. Performance Lighthouse : 74 à 99 ; SEO : 73 à 100.',
+    contexte: 'Ce projet consistait à améliorer les performances, le référencement et l’accessibilité du site existant d’une photographe.',
+    realisations: 'J’ai réalisé des audits, optimisé les images et les ressources, amélioré le balisage SEO et apporté des corrections à la galerie.',
+    competences: 'J’ai appris à analyser les résultats de Lighthouse et WAVE, puis à prioriser des actions d’optimisation.',
+    resultat: 'Dans mes mesures Lighthouse, la performance est passée de 74 à 99 et le SEO de 73 à 100.',
+    amelioration: 'Reprendre les trois problèmes de contraste encore signalés par WAVE.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Lighthouse', 'WAVE'],
     images: [
       { src: ninaAccueil, largeur: 1196, hauteur: 768, alt: 'Page d’accueil du site de Nina Carducci avec un carrousel de photographies de mariage' },
@@ -69,8 +78,11 @@ const projets = [
   {
     titre: 'Kasa, application de location',
     categorie: 'React',
-    description: 'Une application responsive de location de logements, réalisée avec des composants React, React Router et des données JSON locales.',
-    realisations: 'Pages de logement, carrousel de photos, accordéons et page d’erreur 404.',
+    contexte: 'Kasa est une application de présentation de logements. L’objectif était de créer une interface responsive avec React à partir de maquettes et de données locales.',
+    realisations: 'J’ai développé les pages de logement, un carrousel de photos, des accordéons et une page d’erreur 404, avec React Router pour la navigation.',
+    competences: 'Ce projet m’a permis de pratiquer les composants React, les routes et l’utilisation de données JSON.',
+    resultat: 'Une application permettant de consulter les logements et leurs informations.',
+    amelioration: 'Ajouter des tests automatisés pour sécuriser les fonctionnalités.',
     technologies: ['React', 'React Router', 'Vite', 'Sass'],
     images: [
       { src: kasaAccueil, largeur: 1247, hauteur: 768, alt: 'Page d’accueil de Kasa avec une bannière et une grille de logements' },
@@ -83,8 +95,11 @@ const projets = [
   {
     titre: 'Mon Vieux Grimoire, site de notation de livres',
     categorie: 'Back-end',
-    description: 'Développement du back-end d’un site permettant aux membres d’ajouter et de noter des livres, à partir d’un front-end fourni.',
-    realisations: 'Création d’une API avec authentification, gestion des livres et optimisation des images envoyées par les utilisateurs.',
+    contexte: 'Une chaîne de librairies souhaitait un site où les membres peuvent ajouter et noter des livres. Le front-end était fourni ; ma mission portait sur le back-end.',
+    realisations: 'J’ai développé une API avec Node.js, Express et MongoDB, avec authentification, gestion des livres et optimisation des images.',
+    competences: 'J’ai pratiqué la création de routes API, la gestion d’une base de données et la protection des opérations nécessitant une connexion.',
+    resultat: 'Un back-end permettant notamment l’inscription, la connexion, la consultation et la notation des livres.',
+    amelioration: 'Renforcer les tests automatisés des routes et des cas d’erreur.',
     technologies: ['Node.js', 'Express', 'MongoDB', 'API REST'],
     images: [
       { src: grimoireAccueil, largeur: 1024, hauteur: 768, alt: 'Page d’accueil de Mon Vieux Grimoire présentant des livres et leurs notes' },
@@ -97,8 +112,11 @@ const projets = [
   {
     titre: 'Qwanta, planification de projet',
     categorie: 'Planification',
-    description: 'Planification d’un site permettant aux restaurateurs de créer et mettre en page leurs menus.',
-    realisations: 'Veille, spécifications techniques et organisation de 16 user stories en 29 tâches dans un Kanban.',
+    contexte: 'Qwanta souhaitait préparer le développement de Menu Maker, un outil permettant aux restaurateurs de créer et mettre en page leurs menus.',
+    realisations: 'J’ai effectué une veille, rédigé des spécifications techniques et organisé les besoins dans un Kanban.',
+    competences: 'Ce projet m’a permis de pratiquer l’analyse des besoins, la recherche de solutions techniques et le découpage d’un projet.',
+    resultat: 'Des spécifications et un tableau de suivi comprenant 16 user stories découpées en 29 tâches. Le travail portait sur la préparation du projet, pas sur le développement du site.',
+    amelioration: 'Actualiser les estimations et les choix techniques avant un éventuel développement.',
     technologies: ['Notion', 'Kanban', 'Veille', 'Spécifications'],
     images: [
       { src: qwantaMaquette, largeur: 1246, hauteur: 493, alt: 'Maquette fournie du site de création de menus pour restaurateurs' },
@@ -112,6 +130,7 @@ const projets = [
 function Projets() {
   const carrousel = useRef(null)
   const [projetActif, setProjetActif] = useState(0)
+  const [detailsOuverts, setDetailsOuverts] = useState(false)
 
   useEffect(() => {
     const element = carrousel.current
@@ -178,8 +197,10 @@ function Projets() {
                   Projet {index + 1} sur {projets.length} · {projet.categorie}
                 </p>
                 <h3>{projet.titre}</h3>
-                <p>{projet.description}</p>
-                <p>{projet.realisations}</p>
+                <dl className="projet-details">
+                  <div><dt>Contexte et objectif</dt><dd>{projet.contexte}</dd></div>
+                  <div><dt>Réalisation</dt><dd>{projet.realisations}</dd></div>
+                </dl>
                 <ul className="projet-technologies" aria-label="Technologies et outils">
                   {projet.technologies.map((technologie) => (
                     <li key={technologie}>
@@ -201,6 +222,27 @@ function Projets() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="projet-suite">
+          <button
+            type="button"
+            className="projet-suite-bouton"
+            aria-expanded={detailsOuverts}
+            aria-controls="details-projet"
+            onClick={() => setDetailsOuverts(!detailsOuverts)}
+          >
+            <span className="projet-suite-fleche" aria-hidden="true">▸</span>
+            En savoir plus sur {projets[projetActif].titre}
+          </button>
+          <div id="details-projet" className="projet-suite-panneau" data-ouvert={detailsOuverts}>
+            <div className="projet-suite-interieur">
+              <dl className="projet-details projet-details-suite">
+                <div><dt>Compétences développées</dt><dd>{projets[projetActif].competences}</dd></div>
+                <div><dt>Résultat</dt><dd>{projets[projetActif].resultat}</dd></div>
+                <div><dt>Amélioration possible</dt><dd>{projets[projetActif].amelioration}</dd></div>
+              </dl>
+            </div>
+          </div>
         </div>
         <div className="projets-navigation" aria-label="Navigation des projets">
           <button
